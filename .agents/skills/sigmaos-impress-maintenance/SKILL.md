@@ -1,6 +1,6 @@
 ---
 name: sigmaos-impress-maintenance
-description: Maintain SigmaOS-impress (component): SigmaOS integration component
+description: "Maintain SigmaOS-impress (component): SigmaOS integration component"
 ---
 
 # SigmaOS-impress Maintenance & Parity Skill
