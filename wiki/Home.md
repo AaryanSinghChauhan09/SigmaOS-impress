@@ -1,6 +1,6 @@
 # SigmaOS-impress
 
-SigmaOS integration component
+SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library.
 
 ## Overview
 
