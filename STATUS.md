@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration component
+- **Description:** SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-impress` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
