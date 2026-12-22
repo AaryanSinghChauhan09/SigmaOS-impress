@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library"
 
+[contract]
+provides = ["sigmaos-impress"]
+depends_on = []
+
 [maturity]
 status = "implemented"

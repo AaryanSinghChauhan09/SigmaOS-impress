@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-impress is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-impress`
 
 **Depends on:** (none)
 
