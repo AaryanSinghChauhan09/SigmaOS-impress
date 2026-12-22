@@ -1,26 +1,34 @@
 # SigmaOS-impress
 
-SigmaOS integration component.
+> SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library
 
-## Features
+Presentation-editor integration for SigmaOS: template management,
+launch/status helpers, and version reporting for the impress component.
 
-- Configuration management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-impress` / `SigmaOS_impress`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-impress <launch|status|version|templates>
+sigmaos-impress --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-office](https://github.com/AaryanSinghChauhan09/SigmaOS-office)
+- [SigmaOS-writer](https://github.com/AaryanSinghChauhan09/SigmaOS-writer)
