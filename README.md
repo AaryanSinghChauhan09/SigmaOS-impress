@@ -1,6 +1,6 @@
 # SigmaOS-impress
 
-> SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library
+> Front-end over the `SigmaOS_impress` integration library
 
 Presentation-editor integration for SigmaOS: template management,
 launch/status helpers, and version reporting for the impress component.

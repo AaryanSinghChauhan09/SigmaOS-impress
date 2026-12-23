@@ -1,10 +1,10 @@
 # SigmaOS-impress
 
-SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library.
+Front-end over the `SigmaOS_impress` integration library.
 
 ## Overview
 
-`SigmaOS-impress` — SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library. It follows the fleet-wide
+`SigmaOS-impress` — Front-end over the `SigmaOS_impress` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
