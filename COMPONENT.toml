@@ -3,6 +3,7 @@ name = "SigmaOS-impress"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-impress"]
